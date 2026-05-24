@@ -15,8 +15,8 @@ const socials = [
   {
     icon: FaTelegram,
     label: "Telegram",
-    handle: "@mfonusoro",
-    href: "https://t.me/mfonusoro",
+    handle: "@deprofus",
+    href: "https://t.me/deprofus",
     desc: "Best for quick conversations and project discussions.",
     color: "hover:border-[#29B6F6]/30 hover:text-[#29B6F6]",
   },
@@ -24,7 +24,7 @@ const socials = [
     icon: FaLinkedin,
     label: "LinkedIn",
     handle: "Mfon Usoro",
-    href: "https://linkedin.com/in/mfonusoro",
+    href: "https://www.linkedin.com/in/mfon-u-881647189",
     desc: "Professional profile and work history.",
     color: "hover:border-[#0A66C2]/30 hover:text-[#0A66C2]",
   },
@@ -105,10 +105,10 @@ export default function Contact() {
                   <p className="text-xs font-bold text-[#0A84FF] uppercase tracking-wider">Direct Email</p>
                 </div>
                 <a
-                  href="mailto:successdavidpraise99@gmail.com"
+                  href="mailto:usorode@gmail.com"
                   className="text-white font-semibold text-sm hover:text-[#0A84FF] transition-colors break-all"
                 >
-                  successdavidpraise99@gmail.com
+                  usorode@gmail.com
                 </a>
                 <p className="text-[#666] text-xs mt-2 leading-relaxed">
                   For collaboration proposals, hire enquiries, or project briefs — email is the fastest route.

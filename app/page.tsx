@@ -34,8 +34,8 @@ const services = [
 
 const socials = [
   { icon: FaXTwitter, href: "https://x.com/mfonusoro", label: "Twitter/X" },
-  { icon: FaTelegram, href: "https://t.me/mfonusoro", label: "Telegram" },
-  { icon: FaLinkedin, href: "https://linkedin.com/in/mfonusoro", label: "LinkedIn" },
+  { icon: FaTelegram, href: "https://t.me/deprofus", label: "Telegram" },
+  { icon: FaLinkedin, href: "https://www.linkedin.com/in/mfon-u-881647189", label: "LinkedIn" },
   { icon: FaDiscord, href: "https://discord.com/users/mfonusoro", label: "Discord" },
 ];
 

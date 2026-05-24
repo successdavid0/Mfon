@@ -130,7 +130,7 @@ export default function Testimonials() {
               This page grows with every project and collaboration. If you&apos;ve worked with Mfon and would like to share your experience, get in touch.
             </p>
             <a
-              href="mailto:successdavidpraise99@gmail.com?subject=Testimonial for Mfon Usoro"
+              href="mailto:usorode@gmail.com?subject=Testimonial for Mfon Usoro"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#0A84FF] text-white font-bold text-sm hover:bg-[#0066CC] transition-all duration-200"
             >
               Submit a testimonial <ArrowRight size={14} />
