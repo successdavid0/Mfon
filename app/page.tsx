@@ -33,10 +33,10 @@ const services = [
 ];
 
 const socials = [
-  { icon: FaXTwitter, href: "https://x.com/mfonusoro", label: "Twitter/X" },
+  { icon: FaXTwitter, href: "https://x.com/deprofus", label: "Twitter/X" },
   { icon: FaTelegram, href: "https://t.me/deprofus", label: "Telegram" },
   { icon: FaLinkedin, href: "https://www.linkedin.com/in/mfon-u-881647189", label: "LinkedIn" },
-  { icon: FaDiscord, href: "https://discord.com/users/mfonusoro", label: "Discord" },
+  { icon: FaDiscord, href: "https://discord.com/deprofus", label: "Discord" },
 ];
 
 export default function Home() {

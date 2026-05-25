@@ -2,10 +2,10 @@ import Link from "next/link";
 import { FaXTwitter, FaTelegram, FaLinkedin, FaDiscord } from "react-icons/fa6";
 
 const socials = [
-  { icon: FaXTwitter, href: "https://x.com/mfonusoro", label: "X / Twitter" },
+  { icon: FaXTwitter, href: "https://x.com/deprofus", label: "X / Twitter" },
   { icon: FaTelegram, href: "https://t.me/deprofus", label: "Telegram" },
   { icon: FaLinkedin, href: "https://www.linkedin.com/in/mfon-u-881647189", label: "LinkedIn" },
-  { icon: FaDiscord, href: "https://discord.com/users/mfonusoro", label: "Discord" },
+  { icon: FaDiscord, href: "https://discord.com/deprofus", label: "Discord" },
 ];
 
 const navLinks = [

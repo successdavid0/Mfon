@@ -7,8 +7,8 @@ const socials = [
   {
     icon: FaXTwitter,
     label: "X / Twitter",
-    handle: "@mfonusoro",
-    href: "https://x.com/mfonusoro",
+    handle: "@deprofus",
+    href: "https://x.com/deprofus",
     desc: "Follow for threads, insights, and Web3 content.",
     color: "hover:border-white/30 hover:text-white",
   },
@@ -31,8 +31,8 @@ const socials = [
   {
     icon: FaDiscord,
     label: "Discord",
-    handle: "mfonusoro",
-    href: "https://discord.com/users/mfonusoro",
+    handle: "deprofus",
+    href: "https://discord.com/deprofus",
     desc: "Reach out for community or moderation enquiries.",
     color: "hover:border-[#5865F2]/30 hover:text-[#5865F2]",
   },
